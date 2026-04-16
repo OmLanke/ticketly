@@ -12,8 +12,8 @@ function SeatRect({ seat, tier, tierColor, onPress }) {
   const isSelected = selectedSeats.some((s) => s.id === seat.id);
   const isBooked = seat.status === 'booked';
 
-  const fill = isBooked ? '#555' : isSelected ? '#00E676' : tierColor;
-  const textFill = isSelected ? '#000' : isBooked ? '#888' : '#000';
+  const fill = isBooked ? '#C7A882' : isSelected ? '#2E7D32' : tierColor;
+  const textFill = isSelected ? '#FFF' : isBooked ? '#7A5C44' : '#000';
 
   return (
     <Rect
@@ -67,16 +67,16 @@ export default function SVGVenueMap({ venue, newlyUnavailable = [] }) {
 
                       // Colour priority: selected > newly-unavailable > booked > tier
                       const fill = isSelected
-                        ? '#00E676'
+                        ? '#2E7D32'
                         : isNewlyUnavailable
-                        ? '#F97316'   // orange — just became unavailable
+                        ? '#E65100'   // orange — just became unavailable
                         : isBooked
-                        ? '#555'
+                        ? '#C7A882'
                         : section.color;
 
                       const textFill =
-                        isSelected ? '#000'
-                        : isBooked || isNewlyUnavailable ? '#777'
+                        isSelected ? '#FFF'
+                        : isBooked || isNewlyUnavailable ? '#7A5C44'
                         : '#000';
 
                       return (
@@ -140,7 +140,7 @@ const styles = StyleSheet.create({
     marginBottom: 6,
   },
   rowLabel: {
-    color: '#94A3B8',
+    color: '#7A5C44',
     width: 20,
     fontSize: 12,
     fontWeight: '600',

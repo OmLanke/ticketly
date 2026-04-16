@@ -19,8 +19,8 @@ import api from '../../services/api';
 function InputRow({ icon, ...props }) {
   return (
     <View style={inputStyles.wrapper}>
-      <Ionicons name={icon} size={18} color="#6B7280" style={inputStyles.icon} />
-      <TextInput style={inputStyles.field} placeholderTextColor="#6B7280" {...props} />
+      <Ionicons name={icon} size={18} color="#A08060" style={inputStyles.icon} />
+      <TextInput style={inputStyles.field} placeholderTextColor="#A08060" {...props} />
     </View>
   );
 }
@@ -29,17 +29,17 @@ const inputStyles = StyleSheet.create({
   wrapper: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
     marginBottom: 18,
     paddingHorizontal: 14,
   },
   icon: { marginRight: 10 },
   field: {
     flex: 1,
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 16,
     paddingVertical: 14,
   },
@@ -92,7 +92,7 @@ export default function RegisterScreen({ navigation }) {
     >
       <ScrollView contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
         <View style={styles.logoRow}>
-          <Ionicons name="ticket" size={28} color="#7C3AED" />
+          <Ionicons name="ticket" size={28} color="#C74331" />
           <Text style={styles.logoText}>Ticketly</Text>
         </View>
 
@@ -148,15 +148,15 @@ export default function RegisterScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#0F0F1A' },
+  root: { flex: 1, backgroundColor: '#EFD8BB' },
   container: { padding: 24, paddingTop: 60 },
   logoRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 32 },
-  logoText: { color: '#F1F5F9', fontSize: 22, fontWeight: '800', letterSpacing: 1 },
-  title: { color: '#F1F5F9', fontSize: 28, fontWeight: '800', marginBottom: 6 },
-  subtitle: { color: '#94A3B8', fontSize: 15, marginBottom: 32 },
-  label: { color: '#94A3B8', fontSize: 13, fontWeight: '600', marginBottom: 6 },
+  logoText: { color: '#2E2E2E', fontSize: 22, fontWeight: '800', letterSpacing: 1 },
+  title: { color: '#2E2E2E', fontSize: 28, fontWeight: '800', marginBottom: 6 },
+  subtitle: { color: '#7A5C44', fontSize: 15, marginBottom: 32 },
+  label: { color: '#7A5C44', fontSize: 13, fontWeight: '600', marginBottom: 6 },
   btn: {
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     borderRadius: 14,
     paddingVertical: 16,
     alignItems: 'center',
@@ -166,6 +166,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   btnText: { color: '#FFF', fontSize: 17, fontWeight: '700' },
-  switchText: { color: '#94A3B8', textAlign: 'center', fontSize: 14 },
-  link: { color: '#7C3AED', fontWeight: '700' },
+  switchText: { color: '#7A5C44', textAlign: 'center', fontSize: 14 },
+  link: { color: '#C74331', fontWeight: '700' },
 });

@@ -41,7 +41,7 @@ export default function SeatMapScreen({ route, navigation }) {
   if (loading) {
     return (
       <View style={styles.centered}>
-        <ActivityIndicator size="large" color="#7C3AED" />
+        <ActivityIndicator size="large" color="#C74331" />
         <Text style={styles.loadingText}>Loading venue map...</Text>
       </View>
     );
@@ -77,9 +77,9 @@ export default function SeatMapScreen({ route, navigation }) {
       <View style={styles.legend}>
         {[
           { label: 'Available', color: '#4A90D9' },
-          { label: 'Selected', color: '#00E676' },
-          { label: 'Just taken', color: '#F97316' },
-          { label: 'Booked', color: '#555' },
+          { label: 'Selected', color: '#2E7D32' },
+          { label: 'Just taken', color: '#E65100' },
+          { label: 'Booked', color: '#A08060' },
         ].map((item) => (
           <View key={item.label} style={styles.legendItem}>
             <View style={[styles.legendDot, { backgroundColor: item.color }]} />
@@ -104,30 +104,30 @@ export default function SeatMapScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#0F0F1A' },
-  centered: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#0F0F1A' },
-  loadingText: { color: '#94A3B8', marginTop: 12 },
-  errorText: { color: '#F87171', fontSize: 16 },
+  container: { flex: 1, backgroundColor: '#EFD8BB' },
+  centered: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#EFD8BB' },
+  loadingText: { color: '#7A5C44', marginTop: 12 },
+  errorText: { color: '#C74331', fontSize: 16 },
   header: { padding: 16, paddingBottom: 8 },
   headerRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  venueName: { color: '#F1F5F9', fontSize: 18, fontWeight: '700' },
+  venueName: { color: '#2E2E2E', fontSize: 18, fontWeight: '700' },
   liveDot: {
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: '#00E676',
+    backgroundColor: '#2E7D32',
   },
-  hint: { color: '#6B7280', fontSize: 12, marginTop: 4 },
+  hint: { color: '#A08060', fontSize: 12, marginTop: 4 },
   warningBanner: {
     marginTop: 8,
-    backgroundColor: '#431407',
+    backgroundColor: '#FFF3CD',
     borderRadius: 8,
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderWidth: 1,
-    borderColor: '#F97316',
+    borderColor: '#E65100',
   },
-  warningText: { color: '#FED7AA', fontSize: 12, fontWeight: '600' },
+  warningText: { color: '#5D2E00', fontSize: 12, fontWeight: '600' },
   legend: {
     flexDirection: 'row',
     paddingHorizontal: 16,
@@ -137,17 +137,17 @@ const styles = StyleSheet.create({
   },
   legendItem: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   legendDot: { width: 12, height: 12, borderRadius: 3 },
-  legendLabel: { color: '#94A3B8', fontSize: 11 },
+  legendLabel: { color: '#7A5C44', fontSize: 11 },
   stage: {
     marginHorizontal: 40,
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 8,
     paddingVertical: 8,
     alignItems: 'center',
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
   },
-  stageText: { color: '#94A3B8', fontSize: 13, fontWeight: '600', letterSpacing: 2 },
+  stageText: { color: '#7A5C44', fontSize: 13, fontWeight: '600', letterSpacing: 2 },
   mapContainer: { flex: 1 },
 });

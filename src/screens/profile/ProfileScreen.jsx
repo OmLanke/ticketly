@@ -131,22 +131,22 @@ export default function ProfileScreen({ navigation }) {
           style={styles.menuItem}
           onPress={() => navigation.navigate('QRScanner')}
         >
-          <Ionicons name="qr-code-outline" size={22} color="#7C3AED" style={styles.menuIcon} />
+          <Ionicons name="qr-code-outline" size={22} color="#C74331" style={styles.menuIcon} />
           <Text style={styles.menuLabel}>Scan QR (Admin)</Text>
-          <Ionicons name="chevron-forward" size={18} color="#6B7280" />
+          <Ionicons name="chevron-forward" size={18} color="#A08060" />
         </TouchableOpacity>
         <TouchableOpacity
           style={styles.menuItem}
           onPress={() => navigation.openDrawer()}
         >
-          <Ionicons name="menu-outline" size={22} color="#7C3AED" style={styles.menuIcon} />
+          <Ionicons name="menu-outline" size={22} color="#C74331" style={styles.menuIcon} />
           <Text style={styles.menuLabel}>More Options</Text>
-          <Ionicons name="chevron-forward" size={18} color="#6B7280" />
+          <Ionicons name="chevron-forward" size={18} color="#A08060" />
         </TouchableOpacity>
       </View>
 
       <TouchableOpacity style={styles.logoutBtn} onPress={handleLogout}>
-        <Ionicons name="log-out-outline" size={20} color="#F87171" style={{ marginRight: 8 }} />
+        <Ionicons name="log-out-outline" size={20} color="#C74331" style={{ marginRight: 8 }} />
         <Text style={styles.logoutText}>Sign Out</Text>
       </TouchableOpacity>
     </ScrollView>
@@ -154,13 +154,13 @@ export default function ProfileScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#0F0F1A' },
+  container: { flex: 1, backgroundColor: '#EFD8BB' },
   avatarSection: { alignItems: 'center', paddingTop: 40, paddingBottom: 24 },
   avatar: {
     width: 90,
     height: 90,
     borderRadius: 45,
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 14,
@@ -171,25 +171,25 @@ const styles = StyleSheet.create({
     borderRadius: 45,
     marginBottom: 14,
     borderWidth: 2,
-    borderColor: '#7C3AED',
+    borderColor: '#C74331',
   },
   avatarInitial: { color: '#FFF', fontSize: 36, fontWeight: '800' },
   editBadge: {
     position: 'absolute',
     bottom: 14,
     right: -4,
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 12,
     width: 24,
     height: 24,
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
   },
   editBadgeText: { fontSize: 11 },
-  name: { color: '#F1F5F9', fontSize: 22, fontWeight: '700', marginBottom: 4 },
-  email: { color: '#94A3B8', fontSize: 14 },
+  name: { color: '#2E2E2E', fontSize: 22, fontWeight: '700', marginBottom: 4 },
+  email: { color: '#7A5C44', fontSize: 14 },
   statsRow: {
     flexDirection: 'row',
     paddingHorizontal: 20,
@@ -198,39 +198,39 @@ const styles = StyleSheet.create({
   },
   statCard: {
     flex: 1,
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 14,
     padding: 16,
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
   },
-  statValue: { color: '#F1F5F9', fontSize: 28, fontWeight: '800' },
-  statLabel: { color: '#94A3B8', fontSize: 12, marginTop: 4 },
+  statValue: { color: '#2E2E2E', fontSize: 28, fontWeight: '800' },
+  statLabel: { color: '#7A5C44', fontSize: 12, marginTop: 4 },
   menu: { paddingHorizontal: 20, marginBottom: 28 },
   menuItem: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 14,
     padding: 16,
     marginBottom: 10,
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
   },
   menuIcon: { marginRight: 14 },
-  menuLabel: { flex: 1, color: '#F1F5F9', fontSize: 15, fontWeight: '600' },
+  menuLabel: { flex: 1, color: '#2E2E2E', fontSize: 15, fontWeight: '600' },
   logoutBtn: {
     marginHorizontal: 20,
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 14,
     paddingVertical: 16,
     alignItems: 'center',
     marginBottom: 40,
     borderWidth: 1,
-    borderColor: '#7F1D1D',
+    borderColor: '#C74331',
     flexDirection: 'row',
     justifyContent: 'center',
   },
-  logoutText: { color: '#F87171', fontSize: 16, fontWeight: '700' },
+  logoutText: { color: '#C74331', fontSize: 16, fontWeight: '700' },
 });

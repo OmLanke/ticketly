@@ -38,15 +38,15 @@ export default function SelectionSummary({ onProceed }) {
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderTopLeftRadius: 20,
     borderTopRightRadius: 20,
     padding: 16,
     borderTopWidth: 1,
-    borderTopColor: '#374151',
+    borderTopColor: '#C7A882',
   },
   heading: {
-    color: '#94A3B8',
+    color: '#7A5C44',
     fontSize: 12,
     fontWeight: '600',
     marginBottom: 10,
@@ -70,7 +70,7 @@ const styles = StyleSheet.create({
     marginRight: 6,
   },
   removeHint: {
-    color: '#6B7280',
+    color: '#A08060',
     fontSize: 11,
   },
   footer: {
@@ -79,16 +79,16 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
   },
   totalLabel: {
-    color: '#94A3B8',
+    color: '#7A5C44',
     fontSize: 12,
   },
   totalAmount: {
-    color: '#FCD34D',
+    color: '#F2C335',
     fontSize: 22,
     fontWeight: '800',
   },
   proceedBtn: {
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     paddingHorizontal: 20,
     paddingVertical: 14,
     borderRadius: 14,

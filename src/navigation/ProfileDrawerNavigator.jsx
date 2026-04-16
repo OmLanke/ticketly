@@ -12,7 +12,7 @@ const Drawer = createDrawerNavigator();
 function HelpScreen() {
   return (
     <View style={styles.screen}>
-      <Ionicons name="help-buoy" size={48} color="#7C3AED" style={{ marginBottom: 16 }} />
+      <Ionicons name="help-buoy" size={48} color="#C74331" style={{ marginBottom: 16 }} />
       <Text style={styles.title}>Help & Support</Text>
       <Text style={styles.body}>For assistance, contact support@ticketly.app</Text>
     </View>
@@ -22,7 +22,7 @@ function HelpScreen() {
 function PastEventsScreen() {
   return (
     <View style={styles.screen}>
-      <Ionicons name="time" size={48} color="#7C3AED" style={{ marginBottom: 16 }} />
+      <Ionicons name="time" size={48} color="#C74331" style={{ marginBottom: 16 }} />
       <Text style={styles.title}>Past Events</Text>
       <Text style={styles.body}>Completed events will appear here.</Text>
     </View>
@@ -33,12 +33,12 @@ function ProfileDrawer() {
   return (
     <Drawer.Navigator
       screenOptions={{
-        drawerStyle: { backgroundColor: '#1E1E2E' },
-        drawerActiveTintColor: '#7C3AED',
-        drawerInactiveTintColor: '#94A3B8',
-        drawerActiveBackgroundColor: '#2D1B69',
-        headerStyle: { backgroundColor: '#0F0F1A' },
-        headerTintColor: '#F1F5F9',
+        drawerStyle: { backgroundColor: '#F7E3E0' },
+        drawerActiveTintColor: '#C74331',
+        drawerInactiveTintColor: '#7A5C44',
+        drawerActiveBackgroundColor: '#F2C33530',
+        headerStyle: { backgroundColor: '#EFD8BB' },
+        headerTintColor: '#2E2E2E',
         headerTitleStyle: { fontWeight: '700' },
       }}
     >
@@ -85,14 +85,14 @@ export default function ProfileDrawerNavigator() {
         options={{
           headerShown: true,
           title: 'QR Scanner',
-          headerStyle: { backgroundColor: '#0F0F1A' },
-          headerTintColor: '#F1F5F9',
+          headerStyle: { backgroundColor: '#EFD8BB' },
+          headerTintColor: '#2E2E2E',
           headerTitleStyle: { fontWeight: '700' },
           headerLeft: ({ onPress }) => (
             <Ionicons
               name="arrow-back"
               size={24}
-              color="#F1F5F9"
+              color="#2E2E2E"
               style={{ marginLeft: 16 }}
               onPress={onPress}
             />
@@ -104,7 +104,7 @@ export default function ProfileDrawerNavigator() {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#0F0F1A', padding: 24, justifyContent: 'center', alignItems: 'center' },
-  title: { color: '#F1F5F9', fontSize: 22, fontWeight: '700', marginBottom: 12 },
-  body: { color: '#94A3B8', fontSize: 15, textAlign: 'center' },
+  screen: { flex: 1, backgroundColor: '#EFD8BB', padding: 24, justifyContent: 'center', alignItems: 'center' },
+  title: { color: '#2E2E2E', fontSize: 22, fontWeight: '700', marginBottom: 12 },
+  body: { color: '#7A5C44', fontSize: 15, textAlign: 'center' },
 });

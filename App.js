@@ -8,7 +8,7 @@ import AppNavigator from './src/navigation/AppNavigator';
 
 export default function App() {
   return (
-    <GestureHandlerRootView style={{ flex: 1, backgroundColor: '#0F0F1A' }}>
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: '#EFD8BB' }}>
       <Provider store={store}>
         <CartProvider>
           <AppNavigator />

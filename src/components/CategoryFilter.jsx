@@ -28,7 +28,7 @@ export default function CategoryFilter({ activeCategory, onSelect }) {
             <Ionicons
               name={cat.icon}
               size={14}
-              color={active ? '#FFF' : '#94A3B8'}
+              color={active ? '#FFF' : '#7A5C44'}
               style={styles.icon}
             />
             <Text style={[styles.chipText, active && styles.chipTextActive]}>
@@ -53,18 +53,18 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 8,
     borderRadius: 20,
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
     gap: 6,
   },
   chipActive: {
-    backgroundColor: '#7C3AED',
-    borderColor: '#7C3AED',
+    backgroundColor: '#C74331',
+    borderColor: '#C74331',
   },
   icon: {},
   chipText: {
-    color: '#94A3B8',
+    color: '#7A5C44',
     fontSize: 13,
     fontWeight: '600',
   },

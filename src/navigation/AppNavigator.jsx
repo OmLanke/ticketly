@@ -17,7 +17,7 @@ function AuthStack() {
     <Stack.Navigator
       screenOptions={{
         headerShown: false,
-        cardStyle: { backgroundColor: '#0F0F1A', flex: 1 },
+        cardStyle: { backgroundColor: '#EFD8BB', flex: 1 },
       }}
     >
       <Stack.Screen name="Welcome" component={WelcomeScreen} />
@@ -31,10 +31,10 @@ const AppTheme = {
   ...DefaultTheme,
   colors: {
     ...DefaultTheme.colors,
-    background: '#0F0F1A',
-    card: '#0F0F1A',
-    text: '#F1F5F9',
-    border: '#374151',
+    background: '#EFD8BB',
+    card: '#EFD8BB',
+    text: '#2E2E2E',
+    border: '#C7A882',
   },
 };
 

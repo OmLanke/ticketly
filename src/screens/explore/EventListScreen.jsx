@@ -16,10 +16,10 @@ import { formatEventDate } from '../../utils/dateFormatter';
 
 const CATEGORY_META = {
   concert: { icon: 'musical-notes', color: '#10B981' },
-  sports: { icon: 'american-football', color: '#F59E0B' },
-  comedy: { icon: 'happy', color: '#F43F5E' },
+  sports: { icon: 'american-football', color: '#C74331' },
+  comedy: { icon: 'happy', color: '#8B2F22' },
   tech: { icon: 'hardware-chip', color: '#22C55E' },
-  default: { icon: 'calendar', color: '#38BDF8' },
+  default: { icon: 'calendar', color: '#F2C335' },
 };
 
 function getLowestPrice(event) {
@@ -54,7 +54,7 @@ export default function EventListScreen({ navigation }) {
         style={[styles.eventTile, { borderLeftColor: meta.color }]}
       >
         <View style={styles.eventHeaderRow}>
-          <View style={[styles.categoryPill, { backgroundColor: `${meta.color}1F` }]}>
+          <View style={[styles.categoryPill, { backgroundColor: `${meta.color}22` }]}>
             <Ionicons name={meta.icon} size={14} color={meta.color} style={styles.pillIcon} />
             <Text style={[styles.categoryPillText, { color: meta.color }]}>
               {(item.category || 'other').toUpperCase()}
@@ -66,12 +66,12 @@ export default function EventListScreen({ navigation }) {
         <Text style={styles.eventTitle} numberOfLines={2}>{item.title}</Text>
 
         <View style={styles.metaRow}>
-          <Ionicons name="calendar-outline" size={14} color="#93A3B8" style={styles.metaIcon} />
+          <Ionicons name="calendar-outline" size={14} color="#7A5C44" style={styles.metaIcon} />
           <Text style={styles.metaText}>{formatEventDate(item.date)}</Text>
         </View>
 
         <View style={styles.metaRow}>
-          <Ionicons name="ticket-outline" size={14} color="#5EEAD4" style={styles.metaIcon} />
+          <Ionicons name="ticket-outline" size={14} color="#C74331" style={styles.metaIcon} />
           <Text style={styles.metaText}>{item.available_seats} seats left</Text>
         </View>
 
@@ -104,7 +104,7 @@ export default function EventListScreen({ navigation }) {
       <TextInput
         style={styles.searchInput}
         placeholder="Search by event title"
-        placeholderTextColor="#6B7280"
+        placeholderTextColor="#A08060"
         value={searchQuery}
         onChangeText={setSearchQuery}
       />
@@ -116,7 +116,7 @@ export default function EventListScreen({ navigation }) {
   if (loading && events.length === 0) {
     return (
       <View style={styles.centered}>
-        <ActivityIndicator size="large" color="#7C3AED" />
+        <ActivityIndicator size="large" color="#C74331" />
         <Text style={styles.loadingText}>Loading events...</Text>
       </View>
     );
@@ -133,7 +133,7 @@ export default function EventListScreen({ navigation }) {
 
   return (
     <View style={styles.container}>
-      <StatusBar barStyle="light-content" />
+      <StatusBar barStyle="dark-content" />
       <FlatList
         data={events}
         keyExtractor={(item) => String(item.id)}
@@ -152,31 +152,31 @@ export default function EventListScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#070B1C' },
+  container: { flex: 1, backgroundColor: '#EFD8BB' },
   list: { paddingHorizontal: 16, paddingTop: 14, paddingBottom: 24 },
   hero: {
-    backgroundColor: '#0E1633',
+    backgroundColor: '#F7E3E0',
     borderWidth: 1,
-    borderColor: '#1D2A59',
+    borderColor: '#C7A882',
     borderRadius: 16,
     padding: 16,
     marginBottom: 14,
   },
   heroEyebrow: {
-    color: '#60A5FA',
+    color: '#C74331',
     fontSize: 11,
     letterSpacing: 1,
     fontWeight: '700',
     marginBottom: 8,
   },
   heroTitle: {
-    color: '#F8FAFC',
+    color: '#2E2E2E',
     fontSize: 24,
     fontWeight: '800',
     marginBottom: 4,
   },
   heroSubtitle: {
-    color: '#A5B4FC',
+    color: '#7A5C44',
     fontSize: 13,
     marginBottom: 12,
   },
@@ -185,10 +185,10 @@ const styles = StyleSheet.create({
   },
   heroStatBox: {
     flex: 1,
-    backgroundColor: '#101A3B',
+    backgroundColor: '#EFD8BB',
     borderRadius: 10,
     borderWidth: 1,
-    borderColor: '#1E2F66',
+    borderColor: '#C7A882',
     paddingVertical: 10,
     paddingHorizontal: 12,
   },
@@ -196,40 +196,40 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   heroStatValue: {
-    color: '#E2E8F0',
+    color: '#2E2E2E',
     fontSize: 16,
     fontWeight: '700',
   },
   heroStatLabel: {
-    color: '#93A3B8',
+    color: '#7A5C44',
     fontSize: 11,
     marginTop: 2,
     textTransform: 'uppercase',
     letterSpacing: 0.7,
   },
   searchInput: {
-    backgroundColor: '#0F1838',
+    backgroundColor: '#F7E3E0',
     borderRadius: 12,
-    color: '#E2E8F0',
+    color: '#2E2E2E',
     fontSize: 15,
     paddingHorizontal: 16,
     paddingVertical: 12,
     marginBottom: 8,
     borderWidth: 1,
-    borderColor: '#22326A',
+    borderColor: '#C7A882',
   },
   sectionTitle: {
-    color: '#D1D9F0',
+    color: '#2E2E2E',
     fontSize: 17,
     fontWeight: '700',
     marginTop: 14,
     marginBottom: 12,
   },
   eventTile: {
-    backgroundColor: '#0E152F',
+    backgroundColor: '#F7E3E0',
     borderRadius: 14,
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
     borderLeftWidth: 4,
     padding: 14,
     marginBottom: 12,
@@ -256,12 +256,12 @@ const styles = StyleSheet.create({
     letterSpacing: 0.7,
   },
   indexTag: {
-    color: '#64748B',
+    color: '#A08060',
     fontSize: 11,
     fontWeight: '700',
   },
   eventTitle: {
-    color: '#F8FAFC',
+    color: '#2E2E2E',
     fontSize: 18,
     fontWeight: '800',
     marginBottom: 8,
@@ -275,24 +275,24 @@ const styles = StyleSheet.create({
     marginRight: 6,
   },
   metaText: {
-    color: '#9CB0D3',
+    color: '#7A5C44',
     fontSize: 13,
   },
   priceRow: {
     marginTop: 6,
     paddingTop: 10,
     borderTopWidth: 1,
-    borderTopColor: '#1E294F',
+    borderTopColor: '#C7A882',
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
   },
   priceLabel: {
-    color: '#8DA2C8',
+    color: '#7A5C44',
     fontSize: 12,
   },
   priceValue: {
-    color: '#FDE68A',
+    color: '#F2C335',
     fontSize: 17,
     fontWeight: '800',
   },
@@ -301,10 +301,10 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     paddingTop: 80,
-    backgroundColor: '#070B1C',
+    backgroundColor: '#EFD8BB',
   },
-  loadingText: { color: '#9CB0D3', marginTop: 12, fontSize: 14 },
-  errorText: { color: '#F87171', fontSize: 16, fontWeight: '700', marginBottom: 8 },
-  errorHint: { color: '#6B7280', fontSize: 13, textAlign: 'center', paddingHorizontal: 24 },
-  emptyText: { color: '#9CB0D3', fontSize: 16 },
+  loadingText: { color: '#7A5C44', marginTop: 12, fontSize: 14 },
+  errorText: { color: '#C74331', fontSize: 16, fontWeight: '700', marginBottom: 8 },
+  errorHint: { color: '#A08060', fontSize: 13, textAlign: 'center', paddingHorizontal: 24 },
+  emptyText: { color: '#7A5C44', fontSize: 16 },
 });

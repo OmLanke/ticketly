@@ -62,7 +62,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   label: {
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 15,
     fontWeight: '600',
   },
@@ -75,12 +75,12 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 18,
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     alignItems: 'center',
     justifyContent: 'center',
   },
   btnDisabled: {
-    backgroundColor: '#374151',
+    backgroundColor: '#C7A882',
   },
   btnText: {
     color: '#FFF',
@@ -89,7 +89,7 @@ const styles = StyleSheet.create({
     lineHeight: 24,
   },
   count: {
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 18,
     fontWeight: '700',
     minWidth: 30,

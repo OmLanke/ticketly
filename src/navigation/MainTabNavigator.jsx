@@ -15,16 +15,16 @@ function TicketsNavigator() {
   return (
     <TicketsStack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: '#0F0F1A', elevation: 0, shadowOpacity: 0 },
-        headerTintColor: '#F1F5F9',
+        headerStyle: { backgroundColor: '#EFD8BB', elevation: 0, shadowOpacity: 0 },
+        headerTintColor: '#2E2E2E',
         headerTitleStyle: { fontWeight: '700' },
-        cardStyle: { backgroundColor: '#0F0F1A', flex: 1 },
+        cardStyle: { backgroundColor: '#EFD8BB', flex: 1 },
         headerLeft: ({ onPress }) =>
           onPress ? (
             <Ionicons
               name="arrow-back"
               size={24}
-              color="#F1F5F9"
+              color="#2E2E2E"
               style={{ marginLeft: 16 }}
               onPress={onPress}
             />
@@ -38,7 +38,7 @@ function TicketsNavigator() {
           title: 'My Tickets',
           headerLeft: null,
           headerRight: () => (
-            <Ionicons name="ticket-outline" size={20} color="#7C3AED" style={{ marginRight: 16 }} />
+            <Ionicons name="ticket-outline" size={20} color="#C74331" style={{ marginRight: 16 }} />
           ),
         }}
       />
@@ -48,7 +48,7 @@ function TicketsNavigator() {
         options={{
           title: 'Ticket',
           headerRight: () => (
-            <Ionicons name="qr-code-outline" size={20} color="#7C3AED" style={{ marginRight: 16 }} />
+            <Ionicons name="qr-code-outline" size={20} color="#C74331" style={{ marginRight: 16 }} />
           ),
         }}
       />
@@ -68,14 +68,14 @@ export default function MainTabNavigator() {
       screenOptions={({ route }) => ({
         headerShown: false,
         tabBarStyle: {
-          backgroundColor: '#0F0F1A',
-          borderTopColor: '#1E1E2E',
+          backgroundColor: '#EFD8BB',
+          borderTopColor: '#C7A882',
           borderTopWidth: 1,
           height: 62,
           paddingBottom: 8,
         },
-        tabBarActiveTintColor: '#7C3AED',
-        tabBarInactiveTintColor: '#6B7280',
+        tabBarActiveTintColor: '#C74331',
+        tabBarInactiveTintColor: '#A08060',
         tabBarLabelStyle: { fontSize: 11, fontWeight: '600' },
         tabBarIcon: ({ focused, color, size }) => {
           const iconSet = TAB_ICONS[route.name];

@@ -13,7 +13,7 @@ const Stack = createStackNavigator();
 function ExploreHeaderTitle() {
   return (
     <View style={styles.titleRow}>
-      <Ionicons name="ticket" size={20} color="#7C3AED" />
+      <Ionicons name="ticket" size={20} color="#C74331" />
       <Text style={styles.titleText}>Ticketly</Text>
     </View>
   );
@@ -23,10 +23,10 @@ export default function ExploreStackNavigator() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: '#0F0F1A', elevation: 0, shadowOpacity: 0 },
-        headerTintColor: '#F1F5F9',
+        headerStyle: { backgroundColor: '#EFD8BB', elevation: 0, shadowOpacity: 0 },
+        headerTintColor: '#2E2E2E',
         headerTitleStyle: { fontWeight: '700' },
-        cardStyle: { backgroundColor: '#0F0F1A', flex: 1 },
+        cardStyle: { backgroundColor: '#EFD8BB', flex: 1 },
       }}
     >
       <Stack.Screen
@@ -46,7 +46,7 @@ export default function ExploreStackNavigator() {
             <Ionicons
               name="arrow-back"
               size={24}
-              color="#F1F5F9"
+              color="#2E2E2E"
               style={styles.backIcon}
               onPress={() => navigation.goBack()}
             />
@@ -62,13 +62,13 @@ export default function ExploreStackNavigator() {
             <Ionicons
               name="arrow-back"
               size={24}
-              color="#F1F5F9"
+              color="#2E2E2E"
               style={styles.backIcon}
               onPress={() => navigation.goBack()}
             />
           ),
           headerRight: () => (
-            <Ionicons name="map-outline" size={20} color="#7C3AED" style={styles.rightIcon} />
+            <Ionicons name="map-outline" size={20} color="#C74331" style={styles.rightIcon} />
           ),
         })}
       />
@@ -81,13 +81,13 @@ export default function ExploreStackNavigator() {
             <Ionicons
               name="arrow-back"
               size={24}
-              color="#F1F5F9"
+              color="#2E2E2E"
               style={styles.backIcon}
               onPress={() => navigation.goBack()}
             />
           ),
           headerRight: () => (
-            <Ionicons name="lock-closed-outline" size={18} color="#7C3AED" style={styles.rightIcon} />
+            <Ionicons name="lock-closed-outline" size={18} color="#C74331" style={styles.rightIcon} />
           ),
         })}
       />
@@ -102,7 +102,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   titleText: {
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 20,
     fontWeight: '800',
     letterSpacing: 0.5,

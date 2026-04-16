@@ -30,8 +30,8 @@ export default function WelcomeScreen({ navigation }) {
   }, []);
 
   return (
-    <LinearGradient colors={['#0F0F1A', '#1A0A2E', '#0F0F1A']} style={styles.container}>
-      <StatusBar barStyle="light-content" />
+    <LinearGradient colors={['#EFD8BB', '#F7E3E0', '#EFD8BB']} style={styles.container}>
+      <StatusBar barStyle="dark-content" />
       <Animated.View
         style={[
           styles.content,
@@ -60,7 +60,7 @@ export default function WelcomeScreen({ navigation }) {
           style={styles.registerBtn}
           onPress={() => navigation.navigate('Register')}
         >
-          <Ionicons name="person-add-outline" size={20} color="#7C3AED" style={styles.btnIcon} />
+          <Ionicons name="person-add-outline" size={20} color="#C74331" style={styles.btnIcon} />
           <Text style={styles.registerBtnText}>Create Account</Text>
         </TouchableOpacity>
       </Animated.View>
@@ -82,32 +82,32 @@ const styles = StyleSheet.create({
     width: 100,
     height: 100,
     borderRadius: 50,
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 20,
-    shadowColor: '#7C3AED',
+    shadowColor: '#C74331',
     shadowOffset: { width: 0, height: 8 },
-    shadowOpacity: 0.5,
+    shadowOpacity: 0.4,
     shadowRadius: 16,
     elevation: 12,
   },
   appName: {
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 42,
     fontWeight: '800',
     letterSpacing: 2,
     marginBottom: 20,
   },
   tagline: {
-    color: '#94A3B8',
+    color: '#7A5C44',
     fontSize: 18,
     textAlign: 'center',
     lineHeight: 28,
     marginBottom: 48,
   },
   loginBtn: {
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     width: 280,
     paddingVertical: 16,
     borderRadius: 16,
@@ -122,7 +122,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     alignItems: 'center',
     borderWidth: 1.5,
-    borderColor: '#7C3AED',
+    borderColor: '#C74331',
     flexDirection: 'row',
     justifyContent: 'center',
   },
@@ -133,7 +133,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   registerBtnText: {
-    color: '#7C3AED',
+    color: '#C74331',
     fontSize: 17,
     fontWeight: '700',
   },

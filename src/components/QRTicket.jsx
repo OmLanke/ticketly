@@ -49,10 +49,10 @@ const styles = StyleSheet.create({
   container: {
     alignItems: 'center',
     padding: 24,
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderRadius: 20,
     borderWidth: 1,
-    borderColor: '#374151',
+    borderColor: '#C7A882',
   },
   qrWrapper: {
     padding: 16,
@@ -61,13 +61,13 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   bookingId: {
-    color: '#94A3B8',
+    color: '#7A5C44',
     fontSize: 13,
     fontFamily: 'monospace',
     marginBottom: 6,
   },
   hint: {
-    color: '#4B5563',
+    color: '#A08060',
     fontSize: 12,
   },
 });

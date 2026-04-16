@@ -45,7 +45,7 @@ export default function EventDetailScreen({ route, navigation }) {
   if (loading || !selectedEvent || selectedEvent.id !== eventId) {
     return (
       <View style={styles.centered}>
-        <ActivityIndicator size="large" color="#7C3AED" />
+        <ActivityIndicator size="large" color="#C74331" />
       </View>
     );
   }
@@ -89,34 +89,34 @@ export default function EventDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#0F0F1A' },
+  container: { flex: 1, backgroundColor: '#EFD8BB' },
   banner: { width: '100%', height: 240 },
   body: { padding: 20 },
   categoryRow: { marginBottom: 10 },
   category: {
-    color: '#7C3AED',
+    color: '#C74331',
     fontSize: 12,
     fontWeight: '700',
     letterSpacing: 1.2,
   },
   title: {
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 24,
     fontWeight: '800',
     marginBottom: 8,
     lineHeight: 32,
   },
-  date: { color: '#94A3B8', fontSize: 14, marginBottom: 16 },
-  description: { color: '#CBD5E1', fontSize: 15, lineHeight: 24, marginBottom: 24 },
+  date: { color: '#7A5C44', fontSize: 14, marginBottom: 16 },
+  description: { color: '#2E2E2E', fontSize: 15, lineHeight: 24, marginBottom: 24 },
   sectionHeading: {
-    color: '#F1F5F9',
+    color: '#2E2E2E',
     fontSize: 16,
     fontWeight: '700',
     marginBottom: 12,
   },
   tiersRow: { flexDirection: 'row', gap: 12, marginBottom: 24, flexWrap: 'wrap' },
   tierCard: {
-    backgroundColor: '#1E1E2E',
+    backgroundColor: '#F7E3E0',
     borderWidth: 1.5,
     borderRadius: 12,
     paddingHorizontal: 16,
@@ -125,16 +125,16 @@ const styles = StyleSheet.create({
     minWidth: 90,
   },
   tierName: { fontSize: 13, fontWeight: '700', marginBottom: 4 },
-  tierPrice: { color: '#F1F5F9', fontSize: 16, fontWeight: '800' },
-  availability: { color: '#64EDBA', fontSize: 14, marginBottom: 24 },
+  tierPrice: { color: '#2E2E2E', fontSize: 16, fontWeight: '800' },
+  availability: { color: '#2E7D32', fontSize: 14, marginBottom: 24 },
   cta: {
     margin: 20,
-    backgroundColor: '#7C3AED',
+    backgroundColor: '#C74331',
     borderRadius: 16,
     paddingVertical: 18,
     alignItems: 'center',
     marginBottom: 40,
   },
   ctaText: { color: '#FFF', fontSize: 17, fontWeight: '700' },
-  centered: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#0F0F1A' },
+  centered: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#EFD8BB' },
 });
