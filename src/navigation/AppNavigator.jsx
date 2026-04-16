@@ -17,7 +17,7 @@ function AuthStack() {
     <Stack.Navigator
       screenOptions={{
         headerShown: false,
-        cardStyle: { backgroundColor: '#0F0F1A' },
+        cardStyle: { backgroundColor: '#0F0F1A', flex: 1 },
       }}
     >
       <Stack.Screen name="Welcome" component={WelcomeScreen} />

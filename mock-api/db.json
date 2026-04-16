@@ -9,9 +9,21 @@
       "banner_url": "https://picsum.photos/seed/coldplay/800/400",
       "description": "Experience the magic of Coldplay live in Mumbai! Music of the Spheres World Tour promises an unforgettable evening of light, music, and emotion.",
       "price_tiers": [
-        { "tier": "Gold", "price": 4500, "color": "#FFD700" },
-        { "tier": "Silver", "price": 2500, "color": "#C0C0C0" },
-        { "tier": "General", "price": 999, "color": "#4A90D9" }
+        {
+          "tier": "Gold",
+          "price": 4500,
+          "color": "#FFD700"
+        },
+        {
+          "tier": "Silver",
+          "price": 2500,
+          "color": "#C0C0C0"
+        },
+        {
+          "tier": "General",
+          "price": 999,
+          "color": "#4A90D9"
+        }
       ],
       "total_seats": 500,
       "available_seats": 312
@@ -25,9 +37,21 @@
       "banner_url": "https://picsum.photos/seed/ipl/800/400",
       "description": "The ultimate rivalry returns! Mumbai Indians take on Chennai Super Kings in what promises to be a thrilling T20 encounter.",
       "price_tiers": [
-        { "tier": "Gold", "price": 3000, "color": "#FFD700" },
-        { "tier": "Silver", "price": 1500, "color": "#C0C0C0" },
-        { "tier": "General", "price": 500, "color": "#4A90D9" }
+        {
+          "tier": "Gold",
+          "price": 3000,
+          "color": "#FFD700"
+        },
+        {
+          "tier": "Silver",
+          "price": 1500,
+          "color": "#C0C0C0"
+        },
+        {
+          "tier": "General",
+          "price": 500,
+          "color": "#4A90D9"
+        }
       ],
       "total_seats": 1000,
       "available_seats": 543
@@ -41,9 +65,21 @@
       "banner_url": "https://picsum.photos/seed/comedy/800/400",
       "description": "Zakir Khan brings his brand-new stand-up special to Mumbai. An evening of relatable humor, stories, and Sakht Launda energy.",
       "price_tiers": [
-        { "tier": "Gold", "price": 2000, "color": "#FFD700" },
-        { "tier": "Silver", "price": 1200, "color": "#C0C0C0" },
-        { "tier": "General", "price": 699, "color": "#4A90D9" }
+        {
+          "tier": "Gold",
+          "price": 2000,
+          "color": "#FFD700"
+        },
+        {
+          "tier": "Silver",
+          "price": 1200,
+          "color": "#C0C0C0"
+        },
+        {
+          "tier": "General",
+          "price": 699,
+          "color": "#4A90D9"
+        }
       ],
       "total_seats": 300,
       "available_seats": 178
@@ -57,9 +93,21 @@
       "banner_url": "https://picsum.photos/seed/techfest/800/400",
       "description": "India's biggest tech conference featuring keynotes from industry leaders, hands-on workshops, and networking opportunities.",
       "price_tiers": [
-        { "tier": "Gold", "price": 5000, "color": "#FFD700" },
-        { "tier": "Silver", "price": 2500, "color": "#C0C0C0" },
-        { "tier": "General", "price": 999, "color": "#4A90D9" }
+        {
+          "tier": "Gold",
+          "price": 5000,
+          "color": "#FFD700"
+        },
+        {
+          "tier": "Silver",
+          "price": 2500,
+          "color": "#C0C0C0"
+        },
+        {
+          "tier": "General",
+          "price": 999,
+          "color": "#4A90D9"
+        }
       ],
       "total_seats": 500,
       "available_seats": 201
@@ -73,9 +121,21 @@
       "banner_url": "https://picsum.photos/seed/arijit/800/400",
       "description": "The voice of a generation, Arijit Singh, performs his greatest hits live. An evening of soulful music and magical performances.",
       "price_tiers": [
-        { "tier": "Gold", "price": 6000, "color": "#FFD700" },
-        { "tier": "Silver", "price": 3500, "color": "#C0C0C0" },
-        { "tier": "General", "price": 1499, "color": "#4A90D9" }
+        {
+          "tier": "Gold",
+          "price": 6000,
+          "color": "#FFD700"
+        },
+        {
+          "tier": "Silver",
+          "price": 3500,
+          "color": "#C0C0C0"
+        },
+        {
+          "tier": "General",
+          "price": 1499,
+          "color": "#4A90D9"
+        }
       ],
       "total_seats": 1000,
       "available_seats": 389
@@ -101,21 +161,51 @@
               {
                 "row": "A",
                 "seats": [
-                  { "id": "A1", "status": "available" },
-                  { "id": "A2", "status": "booked" },
-                  { "id": "A3", "status": "available" },
-                  { "id": "A4", "status": "available" },
-                  { "id": "A5", "status": "booked" }
+                  {
+                    "id": "A1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A2",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "A3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A5",
+                    "status": "booked"
+                  }
                 ]
               },
               {
                 "row": "B",
                 "seats": [
-                  { "id": "B1", "status": "available" },
-                  { "id": "B2", "status": "available" },
-                  { "id": "B3", "status": "booked" },
-                  { "id": "B4", "status": "available" },
-                  { "id": "B5", "status": "available" }
+                  {
+                    "id": "B1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B3",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "B4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B5",
+                    "status": "available"
+                  }
                 ]
               }
             ]
@@ -129,25 +219,67 @@
               {
                 "row": "C",
                 "seats": [
-                  { "id": "C1", "status": "available" },
-                  { "id": "C2", "status": "available" },
-                  { "id": "C3", "status": "booked" },
-                  { "id": "C4", "status": "booked" },
-                  { "id": "C5", "status": "available" },
-                  { "id": "C6", "status": "available" },
-                  { "id": "C7", "status": "available" }
+                  {
+                    "id": "C1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C3",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "C4",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "C5",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C6",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C7",
+                    "status": "available"
+                  }
                 ]
               },
               {
                 "row": "D",
                 "seats": [
-                  { "id": "D1", "status": "booked" },
-                  { "id": "D2", "status": "available" },
-                  { "id": "D3", "status": "available" },
-                  { "id": "D4", "status": "available" },
-                  { "id": "D5", "status": "booked" },
-                  { "id": "D6", "status": "available" },
-                  { "id": "D7", "status": "available" }
+                  {
+                    "id": "D1",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "D2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "D3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "D4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "D5",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "D6",
+                    "status": "available"
+                  },
+                  {
+                    "id": "D7",
+                    "status": "available"
+                  }
                 ]
               }
             ]
@@ -161,31 +293,91 @@
               {
                 "row": "E",
                 "seats": [
-                  { "id": "E1", "status": "available" },
-                  { "id": "E2", "status": "available" },
-                  { "id": "E3", "status": "available" },
-                  { "id": "E4", "status": "booked" },
-                  { "id": "E5", "status": "available" },
-                  { "id": "E6", "status": "available" },
-                  { "id": "E7", "status": "booked" },
-                  { "id": "E8", "status": "available" },
-                  { "id": "E9", "status": "available" },
-                  { "id": "E10", "status": "available" }
+                  {
+                    "id": "E1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E4",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "E5",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E6",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E7",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "E8",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E9",
+                    "status": "available"
+                  },
+                  {
+                    "id": "E10",
+                    "status": "available"
+                  }
                 ]
               },
               {
                 "row": "F",
                 "seats": [
-                  { "id": "F1", "status": "available" },
-                  { "id": "F2", "status": "booked" },
-                  { "id": "F3", "status": "available" },
-                  { "id": "F4", "status": "available" },
-                  { "id": "F5", "status": "available" },
-                  { "id": "F6", "status": "booked" },
-                  { "id": "F7", "status": "available" },
-                  { "id": "F8", "status": "available" },
-                  { "id": "F9", "status": "booked" },
-                  { "id": "F10", "status": "available" }
+                  {
+                    "id": "F1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "F2",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "F3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "F4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "F5",
+                    "status": "available"
+                  },
+                  {
+                    "id": "F6",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "F7",
+                    "status": "available"
+                  },
+                  {
+                    "id": "F8",
+                    "status": "available"
+                  },
+                  {
+                    "id": "F9",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "F10",
+                    "status": "available"
+                  }
                 ]
               }
             ]
@@ -198,7 +390,7 @@
       "name": "DY Patil Stadium",
       "city": "Mumbai",
       "address": "Sector 7, Nerul, Navi Mumbai 400706",
-      "latitude": 19.0330,
+      "latitude": 19.033,
       "longitude": 73.0297,
       "capacity": 1000,
       "layout": {
@@ -212,11 +404,26 @@
               {
                 "row": "A",
                 "seats": [
-                  { "id": "A1", "status": "available" },
-                  { "id": "A2", "status": "booked" },
-                  { "id": "A3", "status": "available" },
-                  { "id": "A4", "status": "available" },
-                  { "id": "A5", "status": "available" }
+                  {
+                    "id": "A1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A2",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "A3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A5",
+                    "status": "available"
+                  }
                 ]
               }
             ]
@@ -230,12 +437,30 @@
               {
                 "row": "B",
                 "seats": [
-                  { "id": "B1", "status": "available" },
-                  { "id": "B2", "status": "available" },
-                  { "id": "B3", "status": "booked" },
-                  { "id": "B4", "status": "available" },
-                  { "id": "B5", "status": "available" },
-                  { "id": "B6", "status": "available" }
+                  {
+                    "id": "B1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B3",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "B4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B5",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B6",
+                    "status": "available"
+                  }
                 ]
               }
             ]
@@ -249,14 +474,38 @@
               {
                 "row": "C",
                 "seats": [
-                  { "id": "C1", "status": "available" },
-                  { "id": "C2", "status": "available" },
-                  { "id": "C3", "status": "available" },
-                  { "id": "C4", "status": "booked" },
-                  { "id": "C5", "status": "available" },
-                  { "id": "C6", "status": "available" },
-                  { "id": "C7", "status": "available" },
-                  { "id": "C8", "status": "booked" }
+                  {
+                    "id": "C1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C4",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "C5",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C6",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C7",
+                    "status": "available"
+                  },
+                  {
+                    "id": "C8",
+                    "status": "booked"
+                  }
                 ]
               }
             ]
@@ -283,10 +532,22 @@
               {
                 "row": "A",
                 "seats": [
-                  { "id": "A1", "status": "available" },
-                  { "id": "A2", "status": "available" },
-                  { "id": "A3", "status": "booked" },
-                  { "id": "A4", "status": "available" }
+                  {
+                    "id": "A1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A2",
+                    "status": "available"
+                  },
+                  {
+                    "id": "A3",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "A4",
+                    "status": "available"
+                  }
                 ]
               }
             ]
@@ -300,12 +561,30 @@
               {
                 "row": "B",
                 "seats": [
-                  { "id": "B1", "status": "available" },
-                  { "id": "B2", "status": "booked" },
-                  { "id": "B3", "status": "available" },
-                  { "id": "B4", "status": "available" },
-                  { "id": "B5", "status": "available" },
-                  { "id": "B6", "status": "booked" }
+                  {
+                    "id": "B1",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B2",
+                    "status": "booked"
+                  },
+                  {
+                    "id": "B3",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B4",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B5",
+                    "status": "available"
+                  },
+                  {
+                    "id": "B6",
+                    "status": "booked"
+                  }
                 ]
               }
             ]
@@ -314,7 +593,22 @@
       }
     }
   ],
-  "bookings": [],
+  "bookings": [
+    {
+      "id": "GItIScwR6wo",
+      "user_id": "usr_001",
+      "event_id": "evt_001",
+      "seats": [
+        "A3"
+      ],
+      "total_amount": 4500,
+      "status": "confirmed",
+      "created_at": "2026-04-16T21:04:57.399Z",
+      "qr_payload": "{\"bookingId\":\"bkg_1776373497399\",\"userId\":\"usr_001\",\"eventId\":\"evt_001\",\"seats\":[\"A3\"],\"issuedAt\":1776373497400}",
+      "event_title": "Coldplay: Music of the Spheres",
+      "event_date": "2025-11-15T19:00:00Z"
+    }
+  ],
   "users": [
     {
       "id": "usr_001",
@@ -330,5 +624,6 @@
       "password": "test1234",
       "token": "mock_jwt_token_002"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

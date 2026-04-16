@@ -18,7 +18,7 @@ function TicketsNavigator() {
         headerStyle: { backgroundColor: '#0F0F1A', elevation: 0, shadowOpacity: 0 },
         headerTintColor: '#F1F5F9',
         headerTitleStyle: { fontWeight: '700' },
-        cardStyle: { backgroundColor: '#0F0F1A' },
+        cardStyle: { backgroundColor: '#0F0F1A', flex: 1 },
         headerLeft: ({ onPress }) =>
           onPress ? (
             <Ionicons
