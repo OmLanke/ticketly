@@ -1,0 +1,6 @@
+{
+  "/api/events": "/events",
+  "/api/venues": "/venues",
+  "/api/bookings": "/bookings",
+  "/api/users": "/users"
+}

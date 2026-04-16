@@ -1,0 +1,334 @@
+{
+  "events": [
+    {
+      "id": "evt_001",
+      "title": "Coldplay: Music of the Spheres",
+      "category": "concert",
+      "date": "2025-11-15T19:00:00Z",
+      "venue_id": "venue_001",
+      "banner_url": "https://picsum.photos/seed/coldplay/800/400",
+      "description": "Experience the magic of Coldplay live in Mumbai! Music of the Spheres World Tour promises an unforgettable evening of light, music, and emotion.",
+      "price_tiers": [
+        { "tier": "Gold", "price": 4500, "color": "#FFD700" },
+        { "tier": "Silver", "price": 2500, "color": "#C0C0C0" },
+        { "tier": "General", "price": 999, "color": "#4A90D9" }
+      ],
+      "total_seats": 500,
+      "available_seats": 312
+    },
+    {
+      "id": "evt_002",
+      "title": "IPL 2025: MI vs CSK",
+      "category": "sports",
+      "date": "2025-12-01T18:30:00Z",
+      "venue_id": "venue_002",
+      "banner_url": "https://picsum.photos/seed/ipl/800/400",
+      "description": "The ultimate rivalry returns! Mumbai Indians take on Chennai Super Kings in what promises to be a thrilling T20 encounter.",
+      "price_tiers": [
+        { "tier": "Gold", "price": 3000, "color": "#FFD700" },
+        { "tier": "Silver", "price": 1500, "color": "#C0C0C0" },
+        { "tier": "General", "price": 500, "color": "#4A90D9" }
+      ],
+      "total_seats": 1000,
+      "available_seats": 543
+    },
+    {
+      "id": "evt_003",
+      "title": "Stand-Up Night: Zakir Khan Live",
+      "category": "comedy",
+      "date": "2025-11-28T20:00:00Z",
+      "venue_id": "venue_003",
+      "banner_url": "https://picsum.photos/seed/comedy/800/400",
+      "description": "Zakir Khan brings his brand-new stand-up special to Mumbai. An evening of relatable humor, stories, and Sakht Launda energy.",
+      "price_tiers": [
+        { "tier": "Gold", "price": 2000, "color": "#FFD700" },
+        { "tier": "Silver", "price": 1200, "color": "#C0C0C0" },
+        { "tier": "General", "price": 699, "color": "#4A90D9" }
+      ],
+      "total_seats": 300,
+      "available_seats": 178
+    },
+    {
+      "id": "evt_004",
+      "title": "TechFest 2025: Future Decoded",
+      "category": "tech",
+      "date": "2025-12-10T09:00:00Z",
+      "venue_id": "venue_001",
+      "banner_url": "https://picsum.photos/seed/techfest/800/400",
+      "description": "India's biggest tech conference featuring keynotes from industry leaders, hands-on workshops, and networking opportunities.",
+      "price_tiers": [
+        { "tier": "Gold", "price": 5000, "color": "#FFD700" },
+        { "tier": "Silver", "price": 2500, "color": "#C0C0C0" },
+        { "tier": "General", "price": 999, "color": "#4A90D9" }
+      ],
+      "total_seats": 500,
+      "available_seats": 201
+    },
+    {
+      "id": "evt_005",
+      "title": "Arijit Singh: Live in Concert",
+      "category": "concert",
+      "date": "2025-12-20T19:30:00Z",
+      "venue_id": "venue_002",
+      "banner_url": "https://picsum.photos/seed/arijit/800/400",
+      "description": "The voice of a generation, Arijit Singh, performs his greatest hits live. An evening of soulful music and magical performances.",
+      "price_tiers": [
+        { "tier": "Gold", "price": 6000, "color": "#FFD700" },
+        { "tier": "Silver", "price": 3500, "color": "#C0C0C0" },
+        { "tier": "General", "price": 1499, "color": "#4A90D9" }
+      ],
+      "total_seats": 1000,
+      "available_seats": 389
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue_001",
+      "name": "MMRDA Grounds, BKC",
+      "city": "Mumbai",
+      "address": "Bandra Kurla Complex, Mumbai 400051",
+      "latitude": 19.0645,
+      "longitude": 72.8681,
+      "capacity": 500,
+      "layout": {
+        "sections": [
+          {
+            "id": "sec_gold",
+            "label": "Gold",
+            "tier": "Gold",
+            "color": "#FFD700",
+            "rows": [
+              {
+                "row": "A",
+                "seats": [
+                  { "id": "A1", "status": "available" },
+                  { "id": "A2", "status": "booked" },
+                  { "id": "A3", "status": "available" },
+                  { "id": "A4", "status": "available" },
+                  { "id": "A5", "status": "booked" }
+                ]
+              },
+              {
+                "row": "B",
+                "seats": [
+                  { "id": "B1", "status": "available" },
+                  { "id": "B2", "status": "available" },
+                  { "id": "B3", "status": "booked" },
+                  { "id": "B4", "status": "available" },
+                  { "id": "B5", "status": "available" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sec_silver",
+            "label": "Silver",
+            "tier": "Silver",
+            "color": "#C0C0C0",
+            "rows": [
+              {
+                "row": "C",
+                "seats": [
+                  { "id": "C1", "status": "available" },
+                  { "id": "C2", "status": "available" },
+                  { "id": "C3", "status": "booked" },
+                  { "id": "C4", "status": "booked" },
+                  { "id": "C5", "status": "available" },
+                  { "id": "C6", "status": "available" },
+                  { "id": "C7", "status": "available" }
+                ]
+              },
+              {
+                "row": "D",
+                "seats": [
+                  { "id": "D1", "status": "booked" },
+                  { "id": "D2", "status": "available" },
+                  { "id": "D3", "status": "available" },
+                  { "id": "D4", "status": "available" },
+                  { "id": "D5", "status": "booked" },
+                  { "id": "D6", "status": "available" },
+                  { "id": "D7", "status": "available" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sec_general",
+            "label": "General",
+            "tier": "General",
+            "color": "#4A90D9",
+            "rows": [
+              {
+                "row": "E",
+                "seats": [
+                  { "id": "E1", "status": "available" },
+                  { "id": "E2", "status": "available" },
+                  { "id": "E3", "status": "available" },
+                  { "id": "E4", "status": "booked" },
+                  { "id": "E5", "status": "available" },
+                  { "id": "E6", "status": "available" },
+                  { "id": "E7", "status": "booked" },
+                  { "id": "E8", "status": "available" },
+                  { "id": "E9", "status": "available" },
+                  { "id": "E10", "status": "available" }
+                ]
+              },
+              {
+                "row": "F",
+                "seats": [
+                  { "id": "F1", "status": "available" },
+                  { "id": "F2", "status": "booked" },
+                  { "id": "F3", "status": "available" },
+                  { "id": "F4", "status": "available" },
+                  { "id": "F5", "status": "available" },
+                  { "id": "F6", "status": "booked" },
+                  { "id": "F7", "status": "available" },
+                  { "id": "F8", "status": "available" },
+                  { "id": "F9", "status": "booked" },
+                  { "id": "F10", "status": "available" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "venue_002",
+      "name": "DY Patil Stadium",
+      "city": "Mumbai",
+      "address": "Sector 7, Nerul, Navi Mumbai 400706",
+      "latitude": 19.0330,
+      "longitude": 73.0297,
+      "capacity": 1000,
+      "layout": {
+        "sections": [
+          {
+            "id": "sec_gold",
+            "label": "Gold",
+            "tier": "Gold",
+            "color": "#FFD700",
+            "rows": [
+              {
+                "row": "A",
+                "seats": [
+                  { "id": "A1", "status": "available" },
+                  { "id": "A2", "status": "booked" },
+                  { "id": "A3", "status": "available" },
+                  { "id": "A4", "status": "available" },
+                  { "id": "A5", "status": "available" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sec_silver",
+            "label": "Silver",
+            "tier": "Silver",
+            "color": "#C0C0C0",
+            "rows": [
+              {
+                "row": "B",
+                "seats": [
+                  { "id": "B1", "status": "available" },
+                  { "id": "B2", "status": "available" },
+                  { "id": "B3", "status": "booked" },
+                  { "id": "B4", "status": "available" },
+                  { "id": "B5", "status": "available" },
+                  { "id": "B6", "status": "available" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sec_general",
+            "label": "General",
+            "tier": "General",
+            "color": "#4A90D9",
+            "rows": [
+              {
+                "row": "C",
+                "seats": [
+                  { "id": "C1", "status": "available" },
+                  { "id": "C2", "status": "available" },
+                  { "id": "C3", "status": "available" },
+                  { "id": "C4", "status": "booked" },
+                  { "id": "C5", "status": "available" },
+                  { "id": "C6", "status": "available" },
+                  { "id": "C7", "status": "available" },
+                  { "id": "C8", "status": "booked" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "venue_003",
+      "name": "St. Andrews Auditorium",
+      "city": "Mumbai",
+      "address": "St Domnic Rd, Bandra West, Mumbai 400050",
+      "latitude": 19.0596,
+      "longitude": 72.8295,
+      "capacity": 300,
+      "layout": {
+        "sections": [
+          {
+            "id": "sec_gold",
+            "label": "Gold",
+            "tier": "Gold",
+            "color": "#FFD700",
+            "rows": [
+              {
+                "row": "A",
+                "seats": [
+                  { "id": "A1", "status": "available" },
+                  { "id": "A2", "status": "available" },
+                  { "id": "A3", "status": "booked" },
+                  { "id": "A4", "status": "available" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sec_general",
+            "label": "General",
+            "tier": "General",
+            "color": "#4A90D9",
+            "rows": [
+              {
+                "row": "B",
+                "seats": [
+                  { "id": "B1", "status": "available" },
+                  { "id": "B2", "status": "booked" },
+                  { "id": "B3", "status": "available" },
+                  { "id": "B4", "status": "available" },
+                  { "id": "B5", "status": "available" },
+                  { "id": "B6", "status": "booked" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "bookings": [],
+  "users": [
+    {
+      "id": "usr_001",
+      "name": "Om Lanke",
+      "email": "om@example.com",
+      "password": "password123",
+      "token": "mock_jwt_token_001"
+    },
+    {
+      "id": "usr_002",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "test1234",
+      "token": "mock_jwt_token_002"
+    }
+  ]
+}
