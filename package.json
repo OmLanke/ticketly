@@ -50,7 +50,7 @@
   },
   "private": true,
   "devDependencies": {
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^7.29.6",
     "@testing-library/react-native": "^13.3.3",
     "babel-jest": "^30.3.0",
     "babel-preset-expo": "^54.0.10",
